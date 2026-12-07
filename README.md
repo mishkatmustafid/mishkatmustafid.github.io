@@ -1,31 +1,6 @@
-# Personal Portfolio Website of Mishkat Mustafid
+# mishkatmustafid.github.io
 
-## How to Start the Server
+Personal portfolio of Mishkat Mustafid — live at https://mishkatmustafid.github.io
 
-### 1. Clone the project:
-
-- Clone the project repository to your local machine using Git. Use the following command:
-  ```bash
-  git clone https://github.com/mishkatmustafid/mishkatmustafid.github.io
-  ```
-
-### 2. Navigate to the Project Directory:
-
-- Use the `cd` command to navigate into the project directory:
-  ```bash
-  cd mishkatmustafid.github.io
-  ```
-
-### 3. Install Dependencies:
-
-- Before starting the project, you need to install its dependencies. Run the following command:
-  ```bash
-  npm install
-  ```
-
-### 4: Start the Development Server:
-
-- Once the dependencies are installed, you can start the development server. Use the following command:
-  ```bash
-  npm run dev
-  ```
+Plain static HTML: edit `index.html` and push to `main`; the workflow publishes it.
+The previous React/Three.js version lives on the `archive-2024-react` branch.
