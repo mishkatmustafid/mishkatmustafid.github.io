@@ -1,15 +1,190 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/logo.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Mishkat | Portfolio</title>
-    <script type="module" crossorigin src="/assets/index-8098e85a.js"></script>
-    <link rel="stylesheet" href="/assets/index-616bca19.css">
-  </head>
-  <body>
-    <div id="root"></div>
-    
-  </body>
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Mishkat Mustafid | Applied AI Engineer</title>
+<meta name="description" content="Mishkat Mustafid — Applied AI / LLM engineer in London. RAG, tool calling, evals, Python and TypeScript. MSc AI & Robotics." />
+<meta property="og:title" content="Mishkat Mustafid | Applied AI Engineer" />
+<meta property="og:description" content="Applied AI / LLM engineer in London. RAG, agents, evals. Python + TypeScript." />
+<meta property="og:url" content="https://mishkatmustafid.github.io/" />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23111827'/><text x='50' y='68' font-size='52' text-anchor='middle' fill='%2334d399' font-family='monospace'>M</text></svg>" />
+<style>
+  :root{--bg:#0b0f17;--card:#121826;--line:#1f2937;--text:#e5e7eb;--muted:#9ca3af;--accent:#34d399;--accent2:#60a5fa}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;font-size:16px}
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:920px;margin:0 auto;padding:0 22px}
+  nav{position:sticky;top:0;background:rgba(11,15,23,.9);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:10}
+  nav .wrap{display:flex;justify-content:space-between;align-items:center;height:58px}
+  nav .brand{font-weight:700;color:var(--text);font-family:ui-monospace,monospace}
+  nav .links a{color:var(--muted);margin-left:18px;font-size:14px}
+  nav .links a:hover{color:var(--text);text-decoration:none}
+  header{padding:88px 0 64px}
+  .tag{display:inline-block;font-family:ui-monospace,monospace;font-size:13px;color:var(--accent);border:1px solid #1f3d33;background:#0f1f1a;padding:4px 10px;border-radius:999px;margin-bottom:22px}
+  h1{font-size:clamp(34px,6vw,54px);line-height:1.1;letter-spacing:-.02em}
+  h1 span{color:var(--accent)}
+  .lead{font-size:clamp(17px,2.4vw,20px);color:var(--muted);max-width:680px;margin-top:20px}
+  .cta{margin-top:30px;display:flex;flex-wrap:wrap;gap:12px}
+  .btn{display:inline-block;padding:11px 20px;border-radius:10px;font-weight:600;font-size:15px;border:1px solid var(--line);color:var(--text)}
+  .btn.primary{background:var(--accent);color:#04120c;border-color:var(--accent)}
+  .btn:hover{text-decoration:none;opacity:.9}
+  section{padding:56px 0;border-top:1px solid var(--line)}
+  h2{font-size:14px;text-transform:uppercase;letter-spacing:.14em;color:var(--accent);margin-bottom:26px;font-family:ui-monospace,monospace}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+  .card h3{font-size:18px;margin-bottom:6px}
+  .card p{color:var(--muted);font-size:15px}
+  .card .meta{font-size:13px;color:var(--accent2);font-family:ui-monospace,monospace;margin-bottom:10px}
+  .card .actions{margin-top:14px;font-size:14px;display:flex;gap:16px}
+  .featured{grid-column:1/-1;border-color:#1f3d33;background:linear-gradient(180deg,#0f1f1a 0%,var(--card) 70%)}
+  .pills{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+  .pill{font-size:12px;font-family:ui-monospace,monospace;color:var(--muted);border:1px solid var(--line);border-radius:6px;padding:2px 8px}
+  .job{display:grid;grid-template-columns:170px 1fr;gap:18px;padding:18px 0;border-bottom:1px dashed var(--line)}
+  .job:last-child{border-bottom:none}
+  .job .when{color:var(--muted);font-size:14px;font-family:ui-monospace,monospace}
+  .job h3{font-size:17px}
+  .job h3 small{color:var(--muted);font-weight:400}
+  .job ul{margin:8px 0 0 18px;color:var(--muted);font-size:15px}
+  .skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+  .skills h3{font-size:15px;margin-bottom:8px}
+  ul.plain{list-style:none;color:var(--muted);font-size:15px}
+  ul.plain li{padding:6px 0;border-bottom:1px dashed var(--line)}
+  ul.plain li:last-child{border:none}
+  footer{border-top:1px solid var(--line);padding:30px 0 50px;color:var(--muted);font-size:14px}
+  @media(max-width:640px){.job{grid-template-columns:1fr;gap:4px}nav .links a{margin-left:12px;font-size:13px}header{padding:60px 0 44px}}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a class="brand" href="#">mishkat.dev</a>
+  <div class="links"><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#about">About</a><a href="#contact">Contact</a></div>
+</div></nav>
+
+<div class="wrap">
+<header>
+  <div class="tag">Open to Applied AI / LLM Engineer roles · London</div>
+  <h1>Mishkat Mustafid<br/><span>Applied AI Engineer.</span></h1>
+  <p class="lead">I build LLM-powered systems that hold up in production: retrieval with citations, tool calling, agent workflows and evaluations. Python and TypeScript, with a track record shipping backend and full-stack software in FinTech, research and agency teams. MSc Artificial Intelligence &amp; Robotics, University of Hertfordshire.</p>
+  <div class="cta">
+    <a class="btn primary" href="mailto:mishkatmustafid@gmail.com">Email me</a>
+    <a class="btn" href="https://www.linkedin.com/in/mishkatmustafid" target="_blank" rel="noopener">LinkedIn</a>
+    <a class="btn" href="https://github.com/mishkatmustafid" target="_blank" rel="noopener">GitHub</a>
+  </div>
+</header>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="grid">
+    <div class="card featured">
+      <div class="meta">Flagship · in active development</div>
+      <h3>GroundWork — Enterprise AI Operations Copilot</h3>
+      <p>An internal AI platform for operations teams: permission-aware RAG over company documents with citations, tool-calling workflows, agentic task execution, evaluation and observability. Built milestone by milestone with production engineering from day one: strict typing, locked dependencies, pre-commit gates, CI on every pull request and architecture decision records.</p>
+      <div class="pills"><span class="pill">Python 3.12</span><span class="pill">FastAPI</span><span class="pill">RAG</span><span class="pill">Tool calling</span><span class="pill">Evals</span><span class="pill">uv · mypy · ruff</span><span class="pill">GitHub Actions</span></div>
+      <div class="actions"><a href="https://github.com/mishkatmustafid/GroundWork" target="_blank" rel="noopener">Source →</a></div>
+    </div>
+    <div class="card">
+      <div class="meta">Next.js · Expo · Supabase</div>
+      <h3>HeatHelp London</h3>
+      <p>Public-facing MVP for heat-related help in London: web and mobile clients sharing TypeScript contracts, public intake and admin routes, safety disclaimers and emergency rules built in.</p>
+      <div class="actions"><a href="https://github.com/mishkatmustafid/heathelp-london" target="_blank" rel="noopener">Source →</a></div>
+    </div>
+    <div class="card">
+      <div class="meta">LLM intake · recommendation engine</div>
+      <h3>PC Builder Platform</h3>
+      <p>Guided-chat and manual PC builder. An LLM layer turns a user's needs into structured requirements; a deterministic scoring engine picks compatible parts from a Supabase compatibility database.</p>
+      <div class="actions"><span style="color:var(--muted)">In development</span></div>
+    </div>
+    <div class="card">
+      <div class="meta">Machine learning · research</div>
+      <h3>Tracking Ransomware Payments in Bitcoin</h3>
+      <p>Published research applying machine learning to identify ransomware payment transactions in the Bitcoin network.</p>
+    </div>
+    <div class="card">
+      <div class="meta">Next.js · PostgreSQL</div>
+      <h3>FinTrack Dashboard</h3>
+      <p>Full-stack app with authentication, protected dashboard routes and invoice CRUD backed by Postgres.</p>
+      <div class="actions"><a href="https://nextjs-demo-azure-six.vercel.app/" target="_blank" rel="noopener">Live →</a><a href="https://github.com/mishkatmustafid/nextjs-demo" target="_blank" rel="noopener">Source →</a></div>
+    </div>
+    <div class="card">
+      <div class="meta">React · Solidity · Hardhat</div>
+      <h3>Millow</h3>
+      <p>Real-estate marketplace on smart contracts where buyer, seller, inspector and lender complete a sale on-chain.</p>
+      <div class="actions"><a href="https://millow-three.vercel.app" target="_blank" rel="noopener">Live →</a><a href="https://github.com/mishkatmustafid/millow" target="_blank" rel="noopener">Source →</a></div>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <h2>Experience</h2>
+  <div class="job">
+    <div class="when">2024</div>
+    <div><h3>Research Assistant <small>· University College Dublin</small></h3>
+      <ul>
+        <li>Led migration of the HOLOS-IE prototype from a desktop (C#/WPF, MVVM) app to a web application: framework selection, backend architecture, performance.</li>
+        <li>Built frontend and backend components, REST and GraphQL APIs over SQL and NoSQL stores; wrote design documents and gathered feature requirements.</li>
+      </ul></div>
+  </div>
+  <div class="job">
+    <div class="when">2022</div>
+    <div><h3>Backend Developer <small>· Tiger Trade (FinTech)</small></h3>
+      <ul>
+        <li>Built secure FastAPI services with hardened token authentication.</li>
+        <li>Engineered scrapers, crawlers and data clients feeding internal APIs; worked in agile Scrum teams on scalability and security.</li>
+      </ul></div>
+  </div>
+  <div class="job">
+    <div class="when">2022</div>
+    <div><h3>Smart Contracts Volunteer <small>· GALA Exchange</small></h3>
+      <ul><li>Contributed to Web3 smart-contract development.</li></ul></div>
+  </div>
+  <div class="job">
+    <div class="when">2021</div>
+    <div><h3>Full-Stack Developer <small>· Bengal InfoTech</small></h3>
+      <ul>
+        <li>Owned implementation through deployment on React/Redux + Django + PostgreSQL products, including automated build and deploy pipelines and unit testing.</li>
+      </ul></div>
+  </div>
+  <div class="job">
+    <div class="when">2019 – 2021</div>
+    <div><h3>Co-founder <small>· two small businesses, Sylhet</small></h3>
+      <ul><li>Started and ran two ventures end to end — product, operations and customers.</li></ul></div>
+  </div>
+</section>
+
+<section id="about">
+  <h2>About</h2>
+  <div class="skills">
+    <div>
+      <h3>AI / LLM</h3>
+      <ul class="plain"><li>RAG &amp; retrieval with citations</li><li>Tool calling &amp; agents</li><li>Evals &amp; observability</li><li>Classical ML (scikit-learn)</li></ul>
+    </div>
+    <div>
+      <h3>Engineering</h3>
+      <ul class="plain"><li>Python · FastAPI · Django</li><li>TypeScript · React · Next.js · Expo</li><li>PostgreSQL · Supabase</li><li>Docker · CI/CD · Vercel</li></ul>
+    </div>
+    <div>
+      <h3>Education</h3>
+      <ul class="plain"><li>MSc AI &amp; Robotics — University of Hertfordshire (2025–2026)</li><li>BSc Computer Science &amp; Engineering — SUST (2017–2021)</li></ul>
+    </div>
+    <div>
+      <h3>Publications &amp; certs</h3>
+      <ul class="plain"><li>Tracking Ransomware Payment in Bitcoin Network: A Machine Learning Approach</li><li>A Review on Present Developments of Question Answering Systems</li><li>Encode Club Zero-Knowledge Bootcamp; Docker; ML Foundations</li></ul>
+    </div>
+  </div>
+  <p style="color:var(--muted);margin-top:28px;max-width:720px">Currently working inside a busy NHS GP practice in London, which gives me a close view of the operational problems that AI can actually fix: triage, admin load and information retrieval under pressure. Languages: Bengali, English, some Hindi, Italian and Spanish.</p>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p style="font-size:20px">Hiring for applied AI or LLM engineering? <a href="mailto:mishkatmustafid@gmail.com">mishkatmustafid@gmail.com</a></p>
+  <p style="color:var(--muted);margin-top:8px">Based in London · open to full-time roles</p>
+</section>
+</div>
+
+<footer><div class="wrap">© 2026 Mishkat Mustafid · <a href="https://github.com/mishkatmustafid/mishkatmustafid.github.io">source</a></div></footer>
+</body>
 </html>
